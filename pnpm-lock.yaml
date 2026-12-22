@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@volar/typescript':
-        specifier: ^2.4.0
+        specifier: ~2.4.0
         version: 2.4.0
       toml-eslint-parser:
         specifier: ^0.10.0
@@ -22,7 +22,7 @@ importers:
         specifier: ^20.16.1
         version: 20.16.1
       '@volar/language-core':
-        specifier: ^2.4.0
+        specifier: ~2.4.0
         version: 2.4.0
       eslint:
         specifier: ^9.9.1
